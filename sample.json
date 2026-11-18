@@ -1,0 +1,18 @@
+{
+  "supplyLph": 120,
+  "reserveFraction": 0.2,
+  "zones": [
+    {
+      "name": "Herbs",
+      "emitters": 40,
+      "emitterLph": 2,
+      "minutes": 30
+    },
+    {
+      "name": "Beds",
+      "emitters": 30,
+      "emitterLph": 4,
+      "minutes": 45
+    }
+  ]
+}

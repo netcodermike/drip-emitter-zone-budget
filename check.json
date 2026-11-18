@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "usableLph": 96,
+    "litersPerCycle": 130,
+    "overCapacity": [
+      "Beds"
+    ]
+  }
+}
