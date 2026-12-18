@@ -19,3 +19,7 @@ The reserve reduces usable supply capacity. Each zone reports flow and volume fo
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `peakFlowLph`
+
+Report the highest single zone flow in litres per hour for sequential irrigation. JSON input supports UTF-8 with or without a byte order mark.
